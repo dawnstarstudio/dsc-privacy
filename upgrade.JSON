@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "latestVersionCode": 2,
+  "latestVersionName": "1.0.1",
+  "publishedAt": "2026-08-12",
+  "updateUrl": "https://dawnstarstudio.github.io/dsc-privacy/",
+  "releaseNotes": {
+    "zh-CN": [
+      "1.0.1 测试版本，用于验证游戏内更新提示流程。"
+    ],
+    "en-US": [
+      "Version 1.0.1 test release for validating the in-game update prompt flow."
+    ]
+  }
+}
